@@ -375,6 +375,23 @@ Every top repo cited here is minted into a reusable **agentic skill** + a knowle
 
 ---
 
+## 🛰️ Frontier Radar
+
+_The latest surfaced from the people we follow via open arXiv/GitHub APIs (`scripts/track.py`, refreshed weekly). Surname-matched — verify the author._
+
+| Researcher | Most recent work | Date |
+|-----------|------------------|------|
+| Caiming Xiong | [MiniMax-M4: Scaling Model Intelligence Under Compute Constraints](http://arxiv.org/abs/2612.11484v1) | 2026-12-07 |
+| Chris Lu | [Spherical and Euclidean Multi-Bubble Problem: Critical Case](http://arxiv.org/abs/2612.11573v1) | 2026-12-07 |
+| Cong Lu | [Spherical and Euclidean Multi-Bubble Problem: Critical Case](http://arxiv.org/abs/2612.11573v1) | 2026-12-07 |
+| David Ha | [PartBloom: Structure First, Detail Blooms](http://arxiv.org/abs/2612.11570v1) | 2026-12-07 |
+| Jenny Zhang | [Online Neural Postselection of Fault-Tolerant Quantum Resources](http://arxiv.org/abs/2612.11713v1) | 2026-12-07 |
+| Jianguo Zhang | [Online Neural Postselection of Fault-Tolerant Quantum Resources](http://arxiv.org/abs/2612.11713v1) | 2026-12-07 |
+| Minqi Jiang | [Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill](http://arxiv.org/abs/2612.11674v1) | 2026-12-07 |
+| Robert Tjarko Lange | [Programmatic Discovery of Physical Dynamics](http://arxiv.org/abs/2612.11280v1) | 2026-12-07 |
+
+---
+
 ## 📅 Timeline: Key Milestones
 
 ```
