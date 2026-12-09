@@ -364,6 +364,7 @@ Every top repo cited here is minted into a reusable **agentic skill** + a knowle
 | [**BALROG**](https://arxiv.org/abs/2411.13543) | Agentic LLM reasoning on games | ICLR | 2025 | ~116 |
 | [**EXP-Bench**](https://arxiv.org/abs/2505.24785) | AI conducting AI research experiments | arXiv | 2025 | ~23 |
 | [**Agent-as-a-Judge**](https://arxiv.org/abs/2410.10934) | Evaluating agents with agents | arXiv | 2024 | ~196 |
+| [**Bench-DoReMi**](https://arxiv.org/abs/2612.04093) | AI repairing faulty ML models (65 models, no gradients) | arXiv | 2026 | — |
 
 ### Benchmarks & Leaderboards
 
